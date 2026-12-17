@@ -1,0 +1,6 @@
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib\bin\Debug\CatchTheMouse.Lib.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib\bin\Debug\CatchTheMouse.Lib.pdb
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib\obj\Debug\CatchTheMouse.Lib.csproj.AssemblyReference.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib\obj\Debug\CatchTheMouse.Lib.csproj.CoreCompileInputs.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib\obj\Debug\CatchTheMouse.Lib.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib\obj\Debug\CatchTheMouse.Lib.pdb

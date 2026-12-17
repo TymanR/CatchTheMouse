@@ -1,13 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37411.7 d17.14
+VisualStudioVersion = 17.14.37411.7
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatchTheMouse.Lib", "CatchTheMouse.Lib\CatchTheMouse.Lib.csproj", "{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatchTheMouse.GUI", "CatchTheMouse.GUI\CatchTheMouse.GUI.csproj", "{24E18B6B-28B7-4666-AAEC-6571D484AA9B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatchTheMouse.UI", "CatchTheMouse.UI\CatchTheMouse.UI.csproj", "{B184EB30-9400-4AC5-82A7-088A7DF72F59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatchTheMouse.Lib.UnitTests", "CatchTheMouse.Lib.UnitTests\CatchTheMouse.Lib.UnitTests.csproj", "{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -27,6 +29,10 @@ Global
 		{B184EB30-9400-4AC5-82A7-088A7DF72F59}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B184EB30-9400-4AC5-82A7-088A7DF72F59}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B184EB30-9400-4AC5-82A7-088A7DF72F59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

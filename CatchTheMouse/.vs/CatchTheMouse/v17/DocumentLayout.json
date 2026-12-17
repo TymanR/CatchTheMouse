@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}|CatchTheMouse.Lib.UnitTests\\CatchTheMouse.Lib.UnitTests.csproj|c:\\users\\qwerty\\3bhitn\\roman_tyman\\tymanr\\catchthemouse\\catchthemouse.lib.unittests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF2EB41-BCBB-4325-AD5B-BECE3158C269}|CatchTheMouse.Lib.UnitTests\\CatchTheMouse.Lib.UnitTests.csproj|solutionrelative:catchthemouse.lib.unittests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\mousegoofy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\mousegoofy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\mouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\mouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\iplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\iplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\mousetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\mousetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\userloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\userloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\iusersaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\iusersaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\iuserloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\iuserloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\usersaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\usersaveservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\usermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\statisticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\statisticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\playingareaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\playingareaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\statisticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\statisticsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.lib\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B047CC-4A23-4AFB-9E1D-40B66E8B6622}|CatchTheMouse.Lib\\CatchTheMouse.Lib.csproj|solutionrelative:catchthemouse.lib\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\catchthemouse.gui\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{24E18B6B-28B7-4666-AAEC-6571D484AA9B}|CatchTheMouse.GUI\\CatchTheMouse.GUI.csproj|solutionrelative:catchthemouse.gui\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib.UnitTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib.UnitTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib.UnitTests\\UnitTest1.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib.UnitTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:30:17.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Player.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\Player.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Player.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\Player.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:07:32.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:46:40.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\User.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\User.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\User.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\User.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwDYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T13:47:22.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserLoadService.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\UserLoadService.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\UserLoadService.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\UserLoadService.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\UserLoadService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T19:48:59.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Game.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\Game.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Game.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\Game.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T14:16:48.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MouseType.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\MouseType.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\MouseType.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\MouseType.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\MouseType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T15:48:36.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Mouse.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Mouse.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\Mouse.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\Mouse.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\Mouse.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T15:10:00.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserSaveService.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IUserSaveService.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\IUserSaveService.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IUserSaveService.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\IUserSaveService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T19:35:00.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IPlayer.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\IPlayer.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IPlayer.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\IPlayer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T15:09:03.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MouseGoofy.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\MouseGoofy.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\MouseGoofy.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\MouseGoofy.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\MouseGoofy.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T16:16:56.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserLoadService.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IUserLoadService.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\IUserLoadService.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IUserLoadService.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\IUserLoadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T19:34:41.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserSaveService.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\UserSaveService.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\UserSaveService.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\UserSaveService.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\UserSaveService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwCIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T19:49:41.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserManager.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\UserManager.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\UserManager.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\UserManager.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\UserManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T13:49:32.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\LoginForm.cs",
+              "RelativeToolTip": "CatchTheMouse.GUI\\LoginForm.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAzwBAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T15:05:33.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlayingAreaForm.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\PlayingAreaForm.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\PlayingAreaForm.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\PlayingAreaForm.cs",
+              "RelativeToolTip": "CatchTheMouse.GUI\\PlayingAreaForm.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAIwIoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T15:03:27.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\LoginForm.cs [Design]",
+              "RelativeToolTip": "CatchTheMouse.GUI\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T15:05:41.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StatisticsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\StatisticsForm.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\StatisticsForm.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\StatisticsForm.cs [Design]",
+              "RelativeToolTip": "CatchTheMouse.GUI\\StatisticsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T14:23:39.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StatisticsForm.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\StatisticsForm.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\StatisticsForm.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\StatisticsForm.cs",
+              "RelativeToolTip": "CatchTheMouse.GUI\\StatisticsForm.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T14:23:44.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\Program.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\Program.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\Program.cs",
+              "RelativeToolTip": "CatchTheMouse.GUI\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T19:11:16.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "CatchTheMouse.GUI\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.GUI\\Properties\\Resources.resx",
+              "RelativeToolTip": "CatchTheMouse.GUI\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-11-10T16:04:24.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IGame.cs",
+              "DocumentMoniker": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IGame.cs",
+              "RelativeDocumentMoniker": "CatchTheMouse.Lib\\IGame.cs",
+              "ToolTip": "C:\\Users\\qwerty\\3BHITN\\Roman_Tyman\\tymanr\\CatchTheMouse\\CatchTheMouse.Lib\\IGame.cs",
+              "RelativeToolTip": "CatchTheMouse.Lib\\IGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T13:11:52.034Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

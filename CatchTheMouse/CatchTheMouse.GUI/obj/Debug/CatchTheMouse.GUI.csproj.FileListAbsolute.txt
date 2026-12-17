@@ -1,0 +1,16 @@
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\bin\Debug\CatchTheMouse.GUI.exe.config
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\bin\Debug\CatchTheMouse.GUI.exe
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\bin\Debug\CatchTheMouse.GUI.pdb
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\bin\Debug\CatchTheMouse.Lib.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\bin\Debug\CatchTheMouse.Lib.pdb
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.csproj.AssemblyReference.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.LoginForm.resources
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.PlayingAreaForm.resources
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.Properties.Resources.resources
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.csproj.GenerateResource.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.csproj.CoreCompileInputs.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchThe.57C54305.Up2Date
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.exe
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.pdb
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.exe.config
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.GUI\obj\Debug\CatchTheMouse.GUI.StatisticsForm.resources

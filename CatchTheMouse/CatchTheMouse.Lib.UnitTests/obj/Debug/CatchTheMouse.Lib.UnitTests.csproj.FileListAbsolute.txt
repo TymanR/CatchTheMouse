@@ -1,0 +1,17 @@
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\obj\Debug\CatchTheMouse.Lib.UnitTests.csproj.AssemblyReference.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\obj\Debug\CatchTheMouse.Lib.UnitTests.csproj.CoreCompileInputs.cache
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\CatchTheMouse.Lib.UnitTests.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\CatchTheMouse.Lib.UnitTests.pdb
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\CatchTheMouse.Lib.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\CatchTheMouse.Lib.pdb
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\obj\Debug\CatchThe.EBDF3F9E.Up2Date
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\obj\Debug\CatchTheMouse.Lib.UnitTests.dll
+C:\Users\qwerty\3BHITN\Roman_Tyman\tymanr\CatchTheMouse\CatchTheMouse.Lib.UnitTests\obj\Debug\CatchTheMouse.Lib.UnitTests.pdb
