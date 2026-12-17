@@ -24,6 +24,7 @@ namespace CatchTheMouse.Lib
             {
                 return Position.Row;
             }
+            
         }
         public int Column
         {
